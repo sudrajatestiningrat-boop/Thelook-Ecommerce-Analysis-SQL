@@ -43,7 +43,7 @@ terbesar.
 ![Pertanyaan_1](assets/chartjawaban3.png)
 
 Berdasarkan jumlah produk dari masing-masing kategori diatas disimpulkan bahwa :
-- Category Cloating sets sisa sedikit yang menggambarkan produk paling laris dan harus segera di produksi
+- Category Cloating sets sisa sedikit yang menggambarkan produk sisa sedikit tapi tidak perlu di produksi karna kurang laku berdasarkan data penjualan 
 - Category Intimates masih terlalu banyak sehingga produk tidak perlu di produksi dahulu guna mengurangi kelebihan barang di gudang
 
 ### 4. Mengenal Pelanggan dan Pesanan
@@ -61,15 +61,12 @@ order_items.sale_price sebagai nilai transaksi per item.
 
 ![Pertanyaan_1](assets/chartjawaban5.png)
 
+Berdasarkan hasil penjualan produk terbesar yaitu Outwear & Coats dan Jeans. itu mendapatkan penjualan tertinggi dan harus tetap di jaga stoknya agar terus di produksi
 
 
 
 
 
 
-## Key Takeaways
-
-- Ada 80.000 order yang Complete
-- .....
 - ...
   
