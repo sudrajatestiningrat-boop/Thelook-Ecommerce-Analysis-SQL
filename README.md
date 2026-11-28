@@ -64,9 +64,9 @@ order_items.sale_price sebagai nilai transaksi per item.
 Berdasarkan hasil penjualan produk terbesar yaitu Outwear & Coats dan Jeans. itu mendapatkan penjualan tertinggi dan harus tetap di jaga stoknya agar terus di produksi
 
 
+Sekian dan Terimakasih
 
 
 
 
-- ...
   
