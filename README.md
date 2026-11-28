@@ -21,7 +21,7 @@ Tim Product ingin mengetahui karakteristik produk yang dijual. Tampilkan nama pr
 kategori, department, merek, dan harga retail dari tabel products. Batasi hasil menjadi 20
 produk pertama.
 
-![Pertanyaan_1](assets/pertanyaan1.png)
+![Pertanyaan_1](assets/chartjawaban1.png)
 
 Jumlah order dengan status Complete yang tercatat adalah 80.000 order.
 
